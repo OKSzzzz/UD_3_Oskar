@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Sonidos</string>
+    <string name="tambor">Tambor</string>
+    <string name="campana">Beep</string>
+    <string name="laser">Boing</string>
+    <string name="play">Play</string>
+    <string name="pausa">Pausa</string>
+    <string name="silencio">Silencio</string>
+    <string name="volumen">Volumen: %1$d %%</string>
+    <string name="velocidad">Velocidad de efectos: %1$.1fx</string>
+</resources>

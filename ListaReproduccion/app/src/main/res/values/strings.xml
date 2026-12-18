@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lista de reproducción</string>
+    <string name="disco">Disco</string>
+    <string name="anterior">Anterior</string>
+    <string name="siguiente">Siguiente</string>
+    <string name="play">Play</string>
+    <string name="pausa">Pausa</string>
+    <string name="info_pista">%1$d/%2$d · %3$s</string>
+    <string name="tiempo">%1$s / %2$s</string>
+    <string name="pista_error">No se puede reproducir «%1$s». Se salta.</string>
+</resources>

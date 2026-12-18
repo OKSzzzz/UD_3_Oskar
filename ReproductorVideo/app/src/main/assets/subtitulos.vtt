@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.500
+Este es el vídeo local de prueba.
+
+00:00:05.000 --> 00:00:09.500
+Los subtítulos están en un archivo VTT.
+
+00:00:10.000 --> 00:00:14.500
+Cada texto tiene un inicio y un final.
+
+00:00:15.000 --> 00:00:19.500
+Al terminar, empieza el vídeo en red.

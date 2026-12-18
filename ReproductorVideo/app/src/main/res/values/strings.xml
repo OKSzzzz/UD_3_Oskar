@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reproductor de vídeo</string>
+
+    <string name="url_video_red" translatable="false">https://storage.googleapis.com/androiddevelopers/samples_assets/exoplayer-test-media-0/BigBuckBunny_320x180.mp4</string>
+    <string name="titulo_local">Vídeo local</string>
+    <string name="titulo_red">Vídeo en red</string>
+    <string name="info_video">%1$d/%2$d · %3$s</string>
+
+    <string name="anterior">Anterior</string>
+    <string name="siguiente">Siguiente</string>
+    <string name="reintentar">Reintentar</string>
+
+    <string name="estado_parado">Parado</string>
+    <string name="estado_cargando">Cargando…</string>
+    <string name="estado_listo">Listo</string>
+    <string name="estado_terminado">Terminado</string>
+    <string name="estado_error">Error</string>
+
+    <string name="error_conexion">No hay conexión. Comprueba tu red y pulsa Reintentar.</string>
+    <string name="error_servidor">El servidor no ha entregado el vídeo. Prueba más tarde.</string>
+    <string name="error_no_encontrado">No se encuentra el archivo de vídeo.</string>
+    <string name="error_formato">El vídeo está dañado o su formato no es compatible.</string>
+    <string name="error_generico">No se ha podido reproducir el vídeo.</string>
+</resources>

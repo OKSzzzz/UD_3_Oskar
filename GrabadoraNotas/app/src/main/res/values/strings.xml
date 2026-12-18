@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grabadora de notas</string>
+
+    <string name="grabar">Grabar</string>
+    <string name="detener">Detener</string>
+    <string name="escuchar">Escuchar última nota</string>
+    <string name="parar">Parar</string>
+    <string name="nivel">Nivel del micrófono</string>
+
+    <string name="sin_notas">Todavía no hay notas</string>
+    <string name="info_nota">%1$s\n%2$.1f KB</string>
+
+    <string name="permiso_titulo">Permiso de micrófono</string>
+    <string name="permiso_explicacion">La app necesita el micrófono para grabar tus notas de voz. Solo se usa mientras grabas.</string>
+    <string name="continuar">Continuar</string>
+    <string name="ahora_no">Ahora no</string>
+
+    <string name="msg_sin_permiso">Sin permiso de micrófono no se puede grabar. Si ya no aparece la pregunta, actívalo en Ajustes &gt; Aplicaciones.</string>
+    <string name="msg_grabando">Grabando…</string>
+    <string name="msg_guardada">Nota guardada</string>
+    <string name="msg_descartada">Nota descartada: dura menos de 1 segundo</string>
+    <string name="msg_error_grabar">No se ha podido grabar</string>
+    <string name="msg_error_escuchar">No se ha podido reproducir la nota</string>
+</resources>

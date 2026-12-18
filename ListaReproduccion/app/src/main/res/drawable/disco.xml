@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path
+        android:fillColor="#222222"
+        android:pathData="M50,50 m-48,0 a48,48 0,1 1,96 0 a48,48 0,1 1,-96 0" />
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M50,50 m-18,0 a18,18 0,1 1,36 0 a18,18 0,1 1,-36 0" />
+    <!-- Marca descentrada: sin ella no se notaría el giro -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,16 m-5,0 a5,5 0,1 1,10 0 a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,50 m-3,0 a3,3 0,1 1,6 0 a3,3 0,1 1,-6 0" />
+</vector>

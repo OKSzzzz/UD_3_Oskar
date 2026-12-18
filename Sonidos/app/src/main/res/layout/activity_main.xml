@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnTambor"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:text="@string/tambor"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/btnCampana"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/campana"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/btnLaser"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:layout_marginTop="8dp"
+            android:text="@string/laser"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/tvVelocidad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" />
+
+        <SeekBar
+            android:id="@+id/sbVelocidad"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:max="15"
+            android:progress="5" />
+
+        <Button
+            android:id="@+id/btnMusica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/play" />
+
+        <TextView
+            android:id="@+id/tvVolumen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" />
+
+        <SeekBar
+            android:id="@+id/sbVolumen"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:max="100"
+            android:progress="50" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/swSilencio"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/silencio" />
+    </LinearLayout>
+</ScrollView>

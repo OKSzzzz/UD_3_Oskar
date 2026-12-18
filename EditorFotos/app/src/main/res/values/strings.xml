@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Editor de fotos</string>
+
+    <string name="foto">Foto que se está editando</string>
+    <string name="elegir">Elegir foto</string>
+    <string name="rotar">Rotar 90°</string>
+    <string name="grises">Escala de grises</string>
+    <string name="brillo">Brillo: %1$d</string>
+    <string name="contraste">Contraste: %1$d %%</string>
+    <string name="calidad">Calidad: %1$d</string>
+    <string name="comparar">Comparar formatos</string>
+    <string name="guardar">Guardar en la galería</string>
+
+    <string name="jpeg" translatable="false">JPEG</string>
+    <string name="png" translatable="false">PNG</string>
+    <string name="webp" translatable="false">WebP</string>
+
+    <string name="msg_tamano">%1$d × %2$d px</string>
+    <string name="msg_guardada">Guardada en Pictures/UD3: %1$s</string>
+    <string name="msg_error_abrir">No se ha podido abrir la foto</string>
+    <string name="msg_error_guardar">No se ha podido guardar la foto</string>
+</resources>
